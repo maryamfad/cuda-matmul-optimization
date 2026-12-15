@@ -1,0 +1,41 @@
+# ---- Build output ----
+build/
+
+# ---- MSVC / nvcc artifacts (in case something is built outside build/) ----
+*.exe
+*.obj
+*.o
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.idb
+
+# ---- nvcc intermediate files (e.g. from --keep) ----
+*.ii
+*.cubin
+*.fatbin
+*.fatbin.c
+*.module_id
+*.cudafe1.*
+*.stub.c
+*.reg.c
+
+# ---- Python ----
+.venv/
+__pycache__/
+*.pyc
+
+# ---- Raw profiler dumps (commit summarized results instead) ----
+*.nvprof
+*.nvvp
+
+# ---- Editors / IDEs ----
+.vs/
+.vscode/
+*.suo
+*.user
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
