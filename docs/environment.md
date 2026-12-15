@@ -57,6 +57,21 @@ thermal and power limits. Achievable bandwidth will be measured separately.
 CUDA 11.0 does not support the MSVC 14.4x toolset that ships with Visual Studio 2022,
 so the v142 (14.29) toolset is selected explicitly.
 
+The whole setup is automated in `scripts/build.bat`, which can be run from any
+directory in `cmd` or PowerShell:
+
+```bat
+scripts\build.bat
+```
+
+The script runs `vcvars64.bat -vcvars_ver=14.29` inside `setlocal` (so the caller's
+environment is not modified), verifies that the host compiler is MSVC 19.29,
+redirects temporary files to `D:`, and stops at the first error.
+It also strips double quotes from `PATH` before calling `vcvars64.bat`, which fails
+with "... was unexpected at this time" when a `PATH` entry is quoted.
+
+The equivalent manual steps are:
+
 From `cmd.exe`:
 
 ```bat
