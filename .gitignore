@@ -1,6 +1,9 @@
 # ---- Build output ----
 build/
 
+# ---- data ----
+data/
+
 # ---- MSVC / nvcc artifacts (in case something is built outside build/) ----
 *.exe
 *.obj
